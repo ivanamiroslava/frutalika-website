@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Frutalika — Pulpa Natural, Sabor Real</title>
+  <meta name="description" content="Pulpas 100% naturales listas para usar en bebidas, coctelería, cocina y repostería. Soluciones para restaurantes, bares y negocios.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;800;900&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- NAV OVERLAY -->
+  <div class="nav-overlay" id="navOverlay"></div>
+
+  <!-- NAVBAR -->
+  <nav class="navbar" id="navbar">
+    <div class="container">
+      <a href="#" class="nav-logo">
+        <div class="logo-placeholder">🍊</div>
+        Frutalika
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#inicio">Inicio</a></li>
+        <li><a href="#productos">Productos</a></li>
+        <li><a href="#nosotros">Nosotros</a></li>
+        <li><a href="#contacto" class="nav-cta">Contáctanos</a></li>
+      </ul>
+      <div class="hamburger" id="hamburger">
+        <span></span><span></span><span></span>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero" id="inicio">
+    <div class="container">
+      <div class="hero-content">
+        <div class="hero-badge">🍓 Para restaurantes, bares y negocios</div>
+        <h1>Frutalika</h1>
+        <p class="hero-slogan">"Pulpa natural, sabor real"</p>
+        <p class="hero-description">Pulpas 100% naturales listas para usar en bebidas, coctelería, cocina y repostería. Frescura y calidad en cada porción.</p>
+        <div class="hero-actions">
+          <a href="#contacto" class="btn btn-primary">Contáctanos</a>
+          <a href="#productos" class="btn btn-outline">Ver Productos</a>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="floating-fruit">🍓</div>
+        <div class="floating-fruit">🥭</div>
+        <div class="floating-fruit">🍍</div>
+        <div class="floating-fruit">🥝</div>
+        <div class="floating-fruit">🍋</div>
+        <div class="hero-image-wrapper">
+          <img src="hero-fruits.png" alt="Frutas tropicales frescas — Frutalika">
+        </div>
+      </div>
+    </div>
+    <div class="hero-wave">
+      <svg viewBox="0 0 1440 120" fill="none" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none">
+        <path d="M0,64 C360,120 720,0 1080,64 C1260,96 1380,80 1440,64 L1440,120 L0,120 Z" fill="#FFF8F0"/>
+      </svg>
+    </div>
+  </section>
+
+  <!-- PRODUCT SHOWCASE -->
+  <section class="showcase" id="presentaciones">
+    <div class="container">
+      <div class="showcase-content reveal">
+        <div class="showcase-text">
+          <span class="section-badge showcase-badge">📦 Presentaciones</span>
+          <h2 class="section-title">Nuestras Presentaciones</h2>
+          <p class="section-subtitle">Disponibles en botella individual y cubeta de mayoreo para tu negocio.</p>
+          <div class="showcase-features">
+            <div class="showcase-feature">
+              <span>🧴</span>
+              <div>
+                <strong>Botella individual</strong>
+                <p>Ideal para uso diario en barra y cocina</p>
+              </div>
+            </div>
+            <div class="showcase-feature">
+              <span>🪣</span>
+              <div>
+                <strong>Cubeta de mayoreo</strong>
+                <p>Para negocios con alto volumen de consumo</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="showcase-images">
+          <div class="showcase-img-card">
+            <img src="product-bottles.png" alt="Botellas de pulpa natural Ice Frutalika">
+            <div class="showcase-img-label">Botellas individuales</div>
+          </div>
+          <div class="showcase-img-card">
+            <img src="product-bucket.png" alt="Cubeta de pulpa natural Frutalika — Maracuyá">
+            <div class="showcase-img-label">Presentación mayoreo</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRODUCTS -->
+  <section class="products" id="productos">
+    <div class="container">
+      <div class="products-header reveal">
+        <span class="section-badge">🍊 Nuestros Sabores</span>
+        <h2 class="section-title">Productos</h2>
+        <p class="section-subtitle">Amplia variedad de sabores naturales para potenciar tus creaciones culinarias y de coctelería.</p>
+      </div>
+
+      <div class="category-tabs reveal">
+        <button class="category-tab active" data-category="regular">Línea Regular</button>
+        <button class="category-tab" data-category="especial">Pedidos Especiales</button>
+        <button class="category-tab" data-category="temporada">De Temporada</button>
+      </div>
+
+      <!-- LINEA REGULAR -->
+      <div class="category-section active" id="cat-regular">
+        <div class="products-grid">
+          <div class="product-card reveal"><div class="product-card-image" style="background:linear-gradient(135deg,#4A148C,#7B1FA2)"><span class="fruit-emoji">🫐</span><span class="placeholder-label">foto</span></div><div class="product-card-info"><h3>Blueberry</h3><p>Pulpa natural</p></div></div>
+          <div class="product-card reveal"><div class="product-card-image" style="background:linear-gradient(135deg,#8D6E63,#D7CCC8)"><span class="fruit-emoji">🥥</span><span class="placeholder-label">foto</span></div><div class="product-card-info"><h3>Coco</h3><p>Pulpa natural</p></div></div>
+          <div class="product-card reveal"><div class="product-card-image" style="background:linear-gradient(135deg,#E91E63,#F48FB1)"><span class="fruit-emoji">🍓</span><span class="placeholder-label">foto</span></div><div class="product-card-info"><h3>Fresa</h3><p>Pulpa natural</p></div></div>
+          <div class="product-card reveal"><div class="product-card-image" style="background:linear-gradient(135deg,#B71C1C,#E53935)"><span class="fruit-emoji">🍒</span><span class="placeholder-label">foto</span></div><div class="product-card-info"><h3>Frutos Rojos</h3><p>Pulpa natural</p></div></div>
+          <div class="product-card reveal"><div class="product-card-image" style="background:linear-gradient(135deg,#558B2F,#8BC34A)"><span class="fruit-emoji">🍈</span><span class="placeholder-label">foto</span></div><div class="product-card-info"><h3>Guanábana</h3><p>Pulpa natural</p></div></div>
+          <div class="product-card reveal"><div class="product-card-image" style="background:linear-gradient(135deg,#F9A825,#FFEB3B)"><span class="fruit-emoji">🍐</span><span class="placeholder-label">foto</span></div><div class="product-card-info"><h3>Guayaba Amarilla</h3><p>Pulpa natural</p></div></div>
+          <div class="product-card reveal"><div class="product-card-image" style="background:linear-gradient(135deg,#EC407A,#F48FB1)"><span class="fruit-emoji">🍑</span><span class="placeholder-label">foto</span></div><div class="product-card-info"><h3>Guayaba Rosa</h3><p>Pulpa natural</p></div></div>
+          <div class="product-card reveal"><div class="product-card-image" style="background:linear-gradient(135deg,#880E4F,#AD1457)"><span class="fruit-emoji">🌺</span><span class="placeholder-label">foto</span></div><div class="product-card-info"><h3>Jamaica</h3><p>Pulpa natural</p></div></div>
+          <div class="product-card reveal"><div class="product-card-image" style="background:linear-gradient(135deg,#33691E,#689F38)"><span class="fruit-emoji">🥝</span><span class="placeholder-label">foto</span></div><div class="product-card-info"><h3>Kiwi</h3><p>Pulpa natural</p></div></div>
+          <div class="product-card reveal"><div class="product-card-image" style="background:linear-gradient(135deg,#F8BBD0,#FCE4EC)"><span class="fruit-emoji">🍇</span><span class="placeholder-label">foto</span></div><div class="product-card-info"><h3>Lichee</h3><p>Pulpa natural</p></div></div>
+          <div class="product-card reveal"><div class="product-card-image" style="background:linear-gradient(135deg,#9E9D24,#CDDC39)"><span class="fruit-emoji">🍋</span><span class="placeholder-label">foto</span></div><div class="product-card-info"><h3>Limón</h3><p>Pulpa natural</p></div></div>
+          <div class="product-card reveal"><div class="product-card-image" style="background:linear-gradient(135deg,#E65100,#FF9800)"><span class="fruit-emoji">🍊</span><span class="placeholder-label">foto</span></div><div class="product-card-info"><h3>Mandarina</h3><p>Pulpa natural</p></div></div>
+          <div class="product-card reveal"><div class="product-card-image" style="background:linear-gradient(135deg,#FF8F00,#FFC107)"><span class="fruit-emoji">🥭</span><span class="placeholder-label">foto</span></div><div class="product-card-info"><h3>Mango</h3><p>Pulpa natural</p></div></div>
+          <div class="product-card reveal"><div class="product-card-image" style="background:linear-gradient(135deg,#BF360C,#FF6D00)"><span class="fruit-emoji">💛</span><span class="placeholder-label">foto</span></div><div class="product-card-info"><h3>Maracuyá</h3><p>Pulpa natural</p></div></div>
+          <div class="product-card reveal"><div class="product-card-image" style="background:linear-gradient(135deg,#EF6C00,#FB8C00)"><span class="fruit-emoji">🍊</span><span class="placeholder-label">foto</span></div><div class="product-card-info"><h3>Naranja</h3><p>Pulpa natural</p></div></div>
+          <div class="product-card reveal"><div class="product-card-image" style="background:linear-gradient(135deg,#F9A825,#FFD54F)"><span class="fruit-emoji">🍍</span><span class="placeholder-label">foto</span></div><div class="product-card-info"><h3>Piña</h3><p>Pulpa natural</p></div></div>
+          <div class="product-card reveal"><div class="product-card-image" style="background:linear-gradient(135deg,#4E342E,#795548)"><span class="fruit-emoji">🌰</span><span class="placeholder-label">foto</span></div><div class="product-card-info"><h3>Tamarindo</h3><p>Pulpa natural</p></div></div>
+        </div>
+      </div>
+
+      <!-- PEDIDOS ESPECIALES -->
+      <div class="category-section" id="cat-especial">
+        <div class="products-grid">
+          <div class="product-card reveal"><div class="product-card-image" style="background:linear-gradient(135deg,#C62828,#E53935)"><span class="fruit-emoji">🫐</span><span class="placeholder-label">foto</span></div><div class="product-card-info"><h3>Arándano</h3><p>Pedido especial</p></div></div>
+          <div class="product-card reveal"><div class="product-card-image" style="background:linear-gradient(135deg,#D84315,#FF5722)"><span class="fruit-emoji">🌶️</span><span class="placeholder-label">foto</span></div><div class="product-card-info"><h3>Chamoy</h3><p>Polvo y líquido</p></div></div>
+          <div class="product-card reveal"><div class="product-card-image" style="background:linear-gradient(135deg,#FF8F00,#FFB74D)"><span class="fruit-emoji">🍑</span><span class="placeholder-label">foto</span></div><div class="product-card-info"><h3>Durazno</h3><p>Pedido especial</p></div></div>
+          <div class="product-card reveal"><div class="product-card-image" style="background:linear-gradient(135deg,#AD1457,#E91E63)"><span class="fruit-emoji">🍓</span><span class="placeholder-label">foto</span></div><div class="product-card-info"><h3>Frambuesa</h3><p>Pedido especial</p></div></div>
+          <div class="product-card reveal"><div class="product-card-image" style="background:linear-gradient(135deg,#2E7D32,#66BB6A)"><span class="fruit-emoji">🍏</span><span class="placeholder-label">foto</span></div><div class="product-card-info"><h3>Manzana Verde</h3><p>Pedido especial</p></div></div>
+          <div class="product-card reveal"><div class="product-card-image" style="background:linear-gradient(135deg,#1B5E20,#4CAF50)"><span class="fruit-emoji">🥒</span><span class="placeholder-label">foto</span></div><div class="product-card-info"><h3>Pepino</h3><p>Pedido especial</p></div></div>
+        </div>
+      </div>
+
+      <!-- TEMPORADA -->
+      <div class="category-section" id="cat-temporada">
+        <div class="products-grid">
+          <div class="product-card reveal"><div class="product-card-image" style="background:linear-gradient(135deg,#6A1B9A,#AB47BC)"><span class="fruit-emoji">🍇</span><span class="placeholder-label">foto</span></div><div class="product-card-info"><h3>Ciruela Roja</h3><p>De temporada</p></div></div>
+          <div class="product-card reveal"><div class="product-card-image" style="background:linear-gradient(135deg,#BF360C,#E64A19)"><span class="fruit-emoji">🍑</span><span class="placeholder-label">foto</span></div><div class="product-card-info"><h3>Mamey</h3><p>De temporada</p></div></div>
+          <div class="product-card reveal"><div class="product-card-image" style="background:linear-gradient(135deg,#E65100,#FF9800)"><span class="fruit-emoji">🍊</span><span class="placeholder-label">foto</span></div><div class="product-card-info"><h3>Tejocote</h3><p>De temporada</p></div></div>
+          <div class="product-card reveal"><div class="product-card-image" style="background:linear-gradient(135deg,#880E4F,#C62828)"><span class="fruit-emoji">🟣</span><span class="placeholder-label">foto</span></div><div class="product-card-info"><h3>Tuna Roja</h3><p>De temporada</p></div></div>
+          <div class="product-card reveal"><div class="product-card-image" style="background:linear-gradient(135deg,#33691E,#7CB342)"><span class="fruit-emoji">🟢</span><span class="placeholder-label">foto</span></div><div class="product-card-info"><h3>Tuna Verde</h3><p>De temporada</p></div></div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="about" id="nosotros">
+    <div class="container">
+      <div class="about-content">
+        <div class="about-text reveal">
+          <span class="section-badge">💚 Nuestra Misión</span>
+          <h2 class="section-title">Sobre Frutalika</h2>
+          <p class="about-mission">Brindar soluciones prácticas y de alta calidad a través de pulpas naturales que faciliten la operación en cocina y barra.</p>
+          <div class="about-features">
+            <div class="about-feature">
+              <div class="about-feature-icon">🍃</div>
+              <h4>100% Natural</h4>
+              <p>Sin conservadores ni colorantes artificiales</p>
+            </div>
+            <div class="about-feature">
+              <div class="about-feature-icon">⚡</div>
+              <h4>Lista para Usar</h4>
+              <p>Ahorra tiempo en la preparación</p>
+            </div>
+            <div class="about-feature">
+              <div class="about-feature-icon">🏪</div>
+              <h4>Para Negocios</h4>
+              <p>Restaurantes, bares y más</p>
+            </div>
+            <div class="about-feature">
+              <div class="about-feature-icon">✨</div>
+              <h4>Alta Calidad</h4>
+              <p>Sabor auténtico en cada porción</p>
+            </div>
+          </div>
+        </div>
+        <div class="about-visual reveal">
+          <div class="about-stat-card">
+            <div class="about-stat-number">28+</div>
+            <div class="about-stat-label">Sabores disponibles</div>
+          </div>
+          <div class="about-stat-card">
+            <div class="about-stat-number">100%</div>
+            <div class="about-stat-label">Ingredientes naturales</div>
+          </div>
+          <div class="about-stat-card">
+            <div class="about-stat-number">🇲🇽</div>
+            <div class="about-stat-label">Hecho en México</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="contact" id="contacto">
+    <div class="container">
+      <div class="contact-header reveal">
+        <span class="section-badge">📞 Hablemos</span>
+        <h2 class="section-title">Contáctanos</h2>
+        <p class="section-subtitle">¿Listo para llevar sabor natural a tu negocio? Escríbenos y con gusto te atendemos.</p>
+      </div>
+      <div class="contact-grid reveal">
+        <div class="contact-card">
+          <div class="contact-icon">📞</div>
+          <h3>Teléfono</h3>
+          <p><a href="tel:+525554931677">55 5493 1677</a></p>
+        </div>
+        <div class="contact-card">
+          <div class="contact-icon">✉️</div>
+          <h3>Email</h3>
+          <p><a href="mailto:frutalika@hotmail.com?subject=Quiero%20saber%20m%C3%A1s%20sobre%20Frutalika&body=Hola%2C%20estoy%20interesado%20en%20los%20concentrados%20Frutalika%2C%20%C2%BFpodr%C3%ADan%20ponerse%20en%20contacto%20conmigo%2C%20por%20favor%3F%20Gracias">frutalika@hotmail.com</a></p>
+        </div>
+        <div class="contact-card">
+          <div class="contact-icon">💬</div>
+          <h3>WhatsApp</h3>
+          <p><a href="https://wa.me/525554931677" target="_blank">Enviar mensaje</a></p>
+        </div>
+      </div>
+      <div class="whatsapp-container reveal">
+        <a href="https://wa.me/525554931677" target="_blank" class="whatsapp-btn">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+          Escríbenos por WhatsApp
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-logo">
+          <div class="footer-logo-placeholder">🍊</div>
+          <div>
+            <div class="footer-brand">Frutalika</div>
+            <div class="footer-slogan">Pulpa natural, sabor real</div>
+          </div>
+        </div>
+        <div class="footer-links">
+          <a href="#inicio">Inicio</a>
+          <a href="#productos">Productos</a>
+          <a href="#nosotros">Nosotros</a>
+          <a href="#contacto">Contacto</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Frutalika. Todos los derechos reservados.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
